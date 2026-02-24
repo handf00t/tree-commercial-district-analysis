@@ -1,0 +1,38 @@
+# Environment
+.env
+
+# Data
+data/raw/
+data/processed/
+data/geojson/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# Project internal docs
+분석계획서.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output (optional - commit figures if needed)
+output/reports/
